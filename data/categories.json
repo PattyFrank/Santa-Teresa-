@@ -1,0 +1,66 @@
+[
+  {
+    "id": "stays",
+    "name": "Stays",
+    "description": "Boutique hotels, surf hostels, jungle villas, and beachfront retreats",
+    "icon": "🏠",
+    "image": "https://images.unsplash.com/photo-1582610116397-edb318620f90?w=600&q=80",
+    "color": "ocean"
+  },
+  {
+    "id": "dining",
+    "name": "Dining",
+    "description": "From fresh ceviche to world-class cuisine under the palms",
+    "icon": "🍽",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80",
+    "color": "sunset"
+  },
+  {
+    "id": "surf",
+    "name": "Surf",
+    "description": "World-class breaks, surf schools, and board rentals",
+    "icon": "🏄",
+    "image": "https://images.unsplash.com/photo-1502680390548-bdbac40b3f1b?w=600&q=80",
+    "color": "ocean"
+  },
+  {
+    "id": "wellness",
+    "name": "Wellness",
+    "description": "Yoga retreats, spa treatments, and holistic healing",
+    "icon": "🧘",
+    "image": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=600&q=80",
+    "color": "jungle"
+  },
+  {
+    "id": "activities",
+    "name": "Activities",
+    "description": "ATV tours, zip-lining, horseback riding, and snorkeling",
+    "icon": "🌴",
+    "image": "https://images.unsplash.com/photo-1533130061792-64b345e4a833?w=600&q=80",
+    "color": "sunset"
+  },
+  {
+    "id": "nightlife",
+    "name": "Nightlife",
+    "description": "Beach bars, live music, sunset cocktails, and dance floors",
+    "icon": "🌙",
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80",
+    "color": "coral"
+  },
+  {
+    "id": "coworking",
+    "name": "Coworking",
+    "description": "Fast WiFi, ocean views, and a thriving nomad community",
+    "icon": "💻",
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+    "color": "ocean"
+  },
+  {
+    "id": "shopping",
+    "name": "Shopping",
+    "description": "Surf shops, boutiques, local crafts, and organic markets",
+    "icon": "🛍",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80",
+    "color": "sunset"
+  }
+]

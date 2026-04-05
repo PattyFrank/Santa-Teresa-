@@ -1,0 +1,8 @@
+[
+  { "label": "Cost of Living", "score": 7, "detail": "$1,200-1,800/mo", "icon": "💰" },
+  { "label": "Internet", "score": 6, "detail": "25-50 Mbps", "icon": "📶" },
+  { "label": "Surf Quality", "score": 9, "detail": "World-class", "icon": "🌊" },
+  { "label": "Safety", "score": 7, "detail": "Generally safe", "icon": "🛡" },
+  { "label": "Weather", "score": 9, "detail": "28°C avg", "icon": "☀️" },
+  { "label": "Community", "score": 8, "detail": "Active nomads", "icon": "👥" }
+]
